@@ -1,4 +1,4 @@
-from datasets import Dataset
+﻿from datasets import Dataset
 from ragas.embeddings import LangchainEmbeddingsWrapper
 from ragas.llms import LangchainLLMWrapper
 from ragas.metrics import (
@@ -9,8 +9,8 @@ from ragas.metrics import (
 )
 from ragas import evaluate
 
-from combine_client import CombineClient
-from models import get_lc_model_client, get_ali_embeddings
+from core.combine_client import CombineClient
+from core.models import get_lc_model_client, get_ali_embeddings
 
 llm = CombineClient()
 llm.load_knowledge()
@@ -55,4 +55,5 @@ result = evaluate(
     ],
 )
 print(result)
+
 

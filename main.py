@@ -1,10 +1,10 @@
-# 导入Gradio库，用于创建交互式Web应用程序
+﻿# 导入Gradio库，用于创建交互式Web应用程序
 import gradio as gr
 from loguru import logger
 # 从llm模块中导入MyLLM类，这是自定义的大型语言模型接口
-from combine_client import CombineClient
-from logger import setup_logger
-from models import ALI_TONGYI_MAX_MODEL, ALI_TONGYI_DEEPSEEK_R1, ALI_TONGYI_DEEPSEEK_V3
+from core.combine_client import CombineClient
+from backend.core.logger import setup_logger
+from core.models import ALI_TONGYI_MAX_MODEL, ALI_TONGYI_DEEPSEEK_R1, ALI_TONGYI_DEEPSEEK_V3
 
 # 定义一个包含两个LLM模型名称的列表，供用户选择
 LLM_MODELS = [ALI_TONGYI_MAX_MODEL, ALI_TONGYI_DEEPSEEK_R1,ALI_TONGYI_DEEPSEEK_V3]
@@ -134,4 +134,5 @@ with (gr.Blocks() as demo):
 
 # 启动 Gradio 应用
 demo.launch()
+
 
