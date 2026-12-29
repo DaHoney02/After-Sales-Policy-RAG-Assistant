@@ -1,0 +1,79 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# IDE & Editor
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==============================
+# Logs & Cache
+# ==============================
+*.log
+logs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Database & RAG Data
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+vector_db/
+persist/
+storage/
+
+# ==============================
+# Uploaded Files
+# ==============================
+uploads/
+temp/
+tmp/
+
+# ==============================
+# Frontend
+# ==============================
+node_modules/
+dist/
+.vite/
+coverage/
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
